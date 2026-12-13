@@ -1,0 +1,18 @@
+
+{
+    "iphone_17_pro_max": {
+        "product_name": "iPhone 17 Pro Max",
+        "quantity": 15,
+        "price": 34990000
+    },
+    "macbook_air_m4": {
+        "product_name": "MacBook Air M4",
+        "quantity": 8,
+        "price": 25990000
+    },
+    "airpods_4": {
+        "product_name": "AirPods 4",
+        "quantity": 0,
+        "price": 3490000
+    }
+}

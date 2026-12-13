@@ -1,0 +1,24 @@
+
+{
+    "DH001": {
+        "customer_name": "Nguyen Van A",
+        "phone": "0901234567",
+        "product": "iPhone 17 Pro Max",
+        "status": "Đang giao",
+        "total": 34990000
+    },
+    "DH002": {
+        "customer_name": "Tran Thi B",
+        "phone": "0912345678",
+        "product": "MacBook Air M4",
+        "status": "Đã giao",
+        "total": 25990000
+    },
+    "DH003": {
+        "customer_name": "Le Van C",
+        "phone": "0987654321",
+        "product": "AirPods 4",
+        "status": "Đang xử lý",
+        "total": 3490000
+    }
+}
